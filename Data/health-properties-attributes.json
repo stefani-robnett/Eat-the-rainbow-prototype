@@ -5,11 +5,13 @@
   },
   {
     "Health property": "Fiber",
-    "Attribute": "Digestion, blood sugar, cholesterol, hunger"
+    "Attribute": "Digestion, blood sugar, cholesterol, hunger",
+    "Special property": "yes"
   },
   {
     "Health property": "Folate",
-    "Attribute": "Cell growth, DNA repair, red blood cells, healthy pregnancy"
+    "Attribute": "Cell growth, DNA repair, red blood cells, healthy pregnancy",
+    "Special property": "yes"
   },
   {
     "Health property": "Iron",
@@ -29,7 +31,8 @@
   },
   {
     "Health property": "B5",
-    "Attribute": "Metabolism, hormones, skin"
+    "Attribute": "Metabolism, hormones, skin",
+    "Special property": "yes"
   },
   {
     "Health property": "Potassium",
@@ -37,11 +40,13 @@
   },
   {
     "Health property": "Selenium",
-    "Attribute": "Antioxidant defense, thyroid, immune system"
+    "Attribute": "Antioxidant defense, thyroid, immune system",
+    "Special property": "yes"
   },
   {
     "Health property": "Thiamin (B1)",
-    "Attribute": "Energy, nerves, heart"
+    "Attribute": "Energy, nerves, heart",
+    "Special property": "yes"
   },
   {
     "Health property": "Vitamin A (RAE)",

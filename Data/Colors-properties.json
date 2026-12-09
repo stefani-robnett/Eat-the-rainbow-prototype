@@ -1,71 +1,71 @@
-
 [
   {
     "Color": "Red",
     "Health properties": [
-        "alpha carotene",
-        "beta cryptoxanthin", 
-        "Vitamin A"
+      "Alpha-carotene",
+      "Beta-cryptoxanthin",
+      "Vitamin A",
+      "Lycopene"
     ]
   },
-    {
+  {
     "Color": "Orange",
     "Health properties": [
-        "Beta-carotene",
-        "limonene", 
-        "vitamin C" 
+      "Beta-carotene",
+      "Limonene",
+      "Vitamin C"
     ]
   },
-    {
+  {
     "Color": "Yellow",
     "Health properties": [
-        "lutein",
-        "zeaxanthin", 
-        "vitamin C" 
+      "Lutein",
+      "Zeaxanthin",
+      "Vitamin C"
     ]
   },
-    {
+  {
     "Color": "Green",
     "Health properties": [
-        "indoles",
-        "vitamin K", 
-        "iron", 
-        "Calcium" 
+      "Indoles",
+      "Vitamin K",
+      "Iron",
+      "Calcium"
     ]
   },
-    {
+  {
     "Color": "Blue",
     "Health properties": [
-        "ellagic acid",
-        "phenolics", 
-        "manganese", 
-        "vitamin E", 
-        "vitamin B-6"
+      "Ellagic acid",
+      "Phenolics",
+      "Manganese",
+      "Vitamin E",
+      "Vitamin B6"
     ]
   },
-    {
+  {
     "Color": "Purple",
     "Health properties": [
-        "Anthocyanins",
-        "Betalains", 
-        "Phosphorus"
+      "Anthocyanins",
+      "Betalains",
+      "Phosphorus"
     ]
   },
-    {
+  {
     "Color": "White",
     "Health properties": [
-        "Allicin",
-        "Allyl sulfides",
-        "Anthoxanthins"
+      "Allicin",
+      "Allyl sulfides",
+      "Anthoxanthins"
     ]
   },
-    {
+  {
     "Color": "Brown",
     "Health properties": [
-        "Tannins",
-        "Copper",
-        "Potassium",
-        "Magnesium"
+      "Tannins",
+      "Copper",
+      "Potassium",
+      "Magnesium"
     ]
   }
 ]
