@@ -3,7 +3,7 @@ let imageModelURL = "https://teachablemachine.withgoogle.com/models/QUCdrFJbJ/"
 let video;
 let textLabel = "Wait please"
 let helpText = "Make sure your lighting is good, and make sure your food is close to the camera"
-let confidenceThreshold = 0.97;
+let confidenceThreshold = 0.95;
 let captureButton;
 
 // MediaPipe Interactive Segmenter (tap-to-cut-out). Pinned to 0.10.x:
