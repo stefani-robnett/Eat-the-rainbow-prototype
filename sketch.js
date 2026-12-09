@@ -37,8 +37,8 @@ let healthLoadError = null; // set if the JSON files couldn't be loaded
 
 // Model labels whose name is different in produce.json
 const LABEL_TO_PRODUCE = {
-  "Garlic": "Garlic bulb",
-  "Carrots": "Orange baby carrot"
+  "Garlic": "Garlic Bulb",
+  "Carrots": "Orange Baby Carrot"
 };
 
 function setup() {
@@ -59,9 +59,10 @@ function setup() {
   // Start both downloads in the background so draw() can show a loading screen
   loadClassifier();
   loadSegmenter();
-  loadHealthData();
+  // loadHealthData(); // JSON nutrient data (disabled)
 }
 
+/* JSON nutrient data (disabled)
 async function loadHealthData() {
   try {
     produceData = await loadJSON("Data/produce.json");
@@ -75,6 +76,7 @@ async function loadHealthData() {
       : "Couldn't load health info (check the files in Data/)";
   }
 }
+*/
 
 async function loadClassifier() {
   try {
@@ -124,7 +126,7 @@ function draw() {
   if (cutout) {
     background(40);
     drawSmallCutout();   // cut-out food at half size
-    drawHealthTable();   // first 3 health properties
+    // drawHealthTable();   // first 3 health properties (JSON nutrient data, disabled)
   } else if (snapshot) {
     drawingContext.drawImage(snapshot, 0, 0, width, height) // frozen snapshot
   } else {
@@ -182,7 +184,7 @@ function toggleCapture() {
     snapshot = grabFrame();
     captureButton.html("Retake");
     classifier.classifyStop();
-    healthRows = getHealthRows(textLabel);
+    // healthRows = getHealthRows(textLabel); // JSON nutrient data (disabled)
     tapMessage = segmenterFailed
       ? "The cutout tool couldn't load. Check your connection and refresh."
       : "Tap the food to cut it out";
@@ -321,6 +323,7 @@ function drawSmallCutout() {
   drawingContext.drawImage(c.canvas, c.minX, c.minY, boxW, boxH, x, y, drawW, drawH);
 }
 
+/* JSON nutrient data (disabled)
 // Look up the first 3 health properties for a model label
 function getHealthRows(label) {
   if (!produceData || !healthData) return null;
@@ -346,6 +349,7 @@ function getHealthRows(label) {
   }
   return rows;
 }
+*/
 
 function drawHealthTable() {
   let x = 10;

@@ -1,0 +1,71 @@
+
+[
+  {
+    "Color": "Red",
+    "Health properties": [
+        "alpha carotene",
+        "beta cryptoxanthin", 
+        "Vitamin A"
+    ]
+  },
+    {
+    "Color": "Orange",
+    "Health properties": [
+        "Beta-carotene",
+        "limonene", 
+        "vitamin C" 
+    ]
+  },
+    {
+    "Color": "Yellow",
+    "Health properties": [
+        "lutein",
+        "zeaxanthin", 
+        "vitamin C" 
+    ]
+  },
+    {
+    "Color": "Green",
+    "Health properties": [
+        "indoles",
+        "vitamin K", 
+        "iron", 
+        "Calcium" 
+    ]
+  },
+    {
+    "Color": "Blue",
+    "Health properties": [
+        "ellagic acid",
+        "phenolics", 
+        "manganese", 
+        "vitamin E", 
+        "vitamin B-6"
+    ]
+  },
+    {
+    "Color": "Purple",
+    "Health properties": [
+        "Anthocyanins",
+        "Betalains", 
+        "Phosphorus"
+    ]
+  },
+    {
+    "Color": "White",
+    "Health properties": [
+        "Allicin",
+        "Allyl sulfides",
+        "Anthoxanthins"
+    ]
+  },
+    {
+    "Color": "Brown",
+    "Health properties": [
+        "Tannins",
+        "Copper",
+        "Potassium",
+        "Magnesium"
+    ]
+  }
+]
