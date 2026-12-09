@@ -1,0 +1,62 @@
+[
+  {
+    "Health property": "Calcium",
+    "Attribute": "Bones and teeth, muscles, nerves, blood clotting"
+  },
+  {
+    "Health property": "Fiber",
+    "Attribute": "Digestion, blood sugar, cholesterol, hunger"
+  },
+  {
+    "Health property": "Folate",
+    "Attribute": "Cell growth, DNA repair, red blood cells, healthy pregnancy"
+  },
+  {
+    "Health property": "Iron",
+    "Attribute": "Energy, fatigue, brain"
+  },
+  {
+    "Health property": "Lycopene",
+    "Attribute": "Antioxidant defense, heart health booster, sun-damage protection for skin"
+  },
+  {
+    "Health property": "Magnesium",
+    "Attribute": "Muscles, nerves, blood pressure, bones, sleep, regulation"
+  },
+  {
+    "Health property": "Manganese",
+    "Attribute": "Bones, antioxidant defense, metabolism"
+  },
+  {
+    "Health property": "B5",
+    "Attribute": "Metabolism, hormones, skin"
+  },
+  {
+    "Health property": "Potassium",
+    "Attribute": "Blood pressure, heart rhythm, muscles"
+  },
+  {
+    "Health property": "Selenium",
+    "Attribute": "Antioxidant defense, thyroid, immune system"
+  },
+  {
+    "Health property": "Thiamin (B1)",
+    "Attribute": "Energy, nerves, heart"
+  },
+  {
+    "Health property": "Vitamin A (RAE)",
+    "Attribute": "Vision, immune system, skin"
+  },
+  {
+    "Health property": "Vitamin B6",
+    "Attribute": "Brain, mood, protein metabolism, immune system"
+  },
+  {
+    "Health property": "Vitamin C",
+    "Attribute": "Immune system, collagen, skin, antioxidant defense, fatigue"
+  },
+  {
+    "Health property": "Vitamin E",
+    "Attribute": "Antioxidant defense, immune system, skin, vision"
+  }
+]
