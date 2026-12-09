@@ -2,6 +2,8 @@ let classifier;
 let imageModelURL = "https://teachablemachine.withgoogle.com/models/QUCdrFJbJ/"
 let video; 
 let textLabel = "Wait please"
+let helpText = "Make sure your lighting is good, and make sure your food is close to the camera"
+let confidenceThreshold = 0.97; 
 
 async function setup() {
   createCanvas(393, 600);
@@ -25,6 +27,14 @@ function draw() {
 }
 
 function handleResult(results){
-  console.log(results)
-  textLabel = results[0].label
+  let top = results[0];
+
+  if (top.confidence >= confidenceThreshold) {
+    console.log(results)
+    textLabel = top.label;
+  } else {
+    textLabel = helpText
+  }
+  // console.log(results)
+  // textLabel = results[0].label
 }
